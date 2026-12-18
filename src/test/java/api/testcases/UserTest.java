@@ -1,6 +1,7 @@
 package api.testcases;
 
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Listeners;
 import org.testng.Assert;
 import org.testng.annotations.*;
 
@@ -9,7 +10,10 @@ import com.github.javafaker.Faker;
 import api.endpoints.userEndPoints;
 import api.payload.user;
 import io.restassured.response.Response;
+import api.utilities.ExtentReportManager;
 
+
+@Listeners(ExtentReportManager.class)
 public class UserTest {
 
 
